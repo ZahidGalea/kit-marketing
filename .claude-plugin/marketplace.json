@@ -1,0 +1,12 @@
+{
+  "name": "kit-marketing",
+  "owner": { "name": "Zahid Galea" },
+  "description": "Kit de marketing para montar y operar una marca",
+  "plugins": [
+    {
+      "name": "kit-marketing",
+      "source": "./",
+      "description": "Investigación, estrategia, hoja de control, creativas, contenido, anuncios y medición para cualquier marca."
+    }
+  ]
+}

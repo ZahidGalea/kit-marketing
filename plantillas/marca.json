@@ -1,0 +1,29 @@
+{
+  "marca": "Nombre de la marca",
+  "hoja": "",
+  "zona_horaria": "hora de (tu país)",
+  "moneda": "$",
+  "color": "1F4E5F",
+  "primera_semana": "2027-01-04",
+  "fecha_meta": "2027-03-31",
+  "numero_que_manda": "repiten",
+  "frase_del_numero": "Personas que compraron esta semana y que ya habían comprado antes.",
+  "lineas": ["Producto principal"],
+  "canales": ["Anuncios de Meta", "Instagram y Facebook sin pagar", "Invitación de un cliente", "Google y otros buscadores", "Directo o sin dato"],
+  "series": ["Aprende", "Se discute", "Dato que se revela", "Para mandárselo a alguien"],
+  "embudo": ["Entran a la web", "Se registran o escriben", "Prueban", "Compran", "Compran otra vez"],
+  "metricas": [
+    { "clave": "repiten", "nombre": "Clientes que repiten", "grupo": "1. El objetivo", "tipo": "numero", "meta": null, "quien": "", "porque": "", "como": "Personas que compraron en los 7 días y que ya habían comprado antes.", "fuente": "La base" },
+    { "clave": "clientes", "nombre": "Clientes en la semana", "grupo": "1. El objetivo", "tipo": "numero", "meta": null, "quien": "", "porque": "", "como": "Personas distintas que compraron al menos una vez.", "fuente": "La base" },
+    { "clave": "altas", "nombre": "Contactos nuevos", "grupo": "2. Los pasos que llevan ahí", "tipo": "numero", "meta": null, "quien": "", "porque": "", "como": "Personas que se registraron o escribieron por primera vez.", "fuente": "La base" },
+    { "clave": "nuevos", "nombre": "Compran por primera vez", "grupo": "2. Los pasos que llevan ahí", "tipo": "numero", "meta": null, "quien": "", "porque": "", "como": "Personas que hicieron la primera compra de su vida.", "fuente": "La base" },
+    { "clave": "ingreso", "nombre": "Lo que entra", "grupo": "3. ¿Ganamos plata?", "tipo": "dinero", "meta": null, "quien": "", "porque": "", "como": "Ventas cobradas, menos devoluciones. Sin envíos, depósitos ni impuestos que no son nuestros.", "fuente": "La base" },
+    { "clave": "costo", "nombre": "Lo que cuesta lo vendido", "grupo": "3. ¿Ganamos plata?", "tipo": "dinero", "mejor": "menos", "meta": null, "quien": "", "porque": "", "como": "Producto, comisión del cobro y envío que pagamos nosotros.", "fuente": "El dueño" },
+    { "clave": "gasto", "nombre": "Gasto en anuncios", "grupo": "3. ¿Ganamos plata?", "tipo": "dinero", "mejor": "menos", "meta": null, "quien": "", "porque": "", "como": "Lo que cobró la plataforma de anuncios.", "fuente": "Meta" },
+    { "clave": "ganancia", "nombre": "Ganancia: lo que entra menos lo que cuesta y los anuncios", "grupo": "3. ¿Ganamos plata?", "tipo": "dinero", "formula": "{ingreso}-{costo}-{gasto}", "meta": null, "quien": "", "porque": "", "como": "No incluye sueldos ni herramientas.", "fuente": "Se calcula" },
+    { "clave": "costo_por_nuevo", "nombre": "Lo que cuesta en anuncios cada cliente nuevo", "grupo": "3. ¿Ganamos plata?", "tipo": "dinero", "mejor": "menos", "formula": "{gasto}/{nuevos}", "meta": null, "quien": "", "porque": "", "como": "Todo el gasto entre todos los clientes nuevos, vengan de donde vengan.", "fuente": "Se calcula" }
+  ],
+  "viralidad": {
+    "publico": { "Producto principal": 15 }
+  }
+}

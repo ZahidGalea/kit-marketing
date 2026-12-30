@@ -1,0 +1,6 @@
+.env*
+credenciales/
+__pycache__/
+*.pyc
+dist/
+.venv/
