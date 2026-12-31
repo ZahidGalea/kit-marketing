@@ -28,7 +28,7 @@ programas y lo aprendido operando una marca real.
 
 ## Instalar
 
-**En Claude Code, como plugin** (el repo es privado: hace falta tener acceso con `gh` o SSH):
+**En Claude Code, como plugin:**
 
 ```sh
 claude plugin marketplace add ZahidGalea/kit-marketing
